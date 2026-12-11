@@ -1,0 +1,17 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  ", or with `--runtime kubernetes` on the workspace's kind cluster at the node's address (the image is the web container's there, run as the host user, its code moved to /opt/leantime).",
+  ".ddev.site,",
+  "\"` runs one of Leantime's own console commands in its container,",
+  "` points the dashboard's Leantime at the site as that account (a new bearer token in the plugin's settings, never shown, its earlier one revoked).",
+  "` says what the site is and lists its accounts; `--run \"",
+  "` sets up webship-js with the Leantime step pack; `--run` runs the suite.",
+  "`bash cmd-leantime-project.sh",
+  "`bash cmd-tools-leantime-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "and `--connect",
+  "Leantime",
+  "LEANTIME",
+  "Leantime's own image (3.17.0 by default, `--release`) on the project's own MariaDB 11.4, on DDEV at https://",
+  "or with `--runtime docker` or `podman` at http://127.0.0.1:"
+]
